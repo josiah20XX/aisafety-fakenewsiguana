@@ -1,8 +1,8 @@
 # FakeNewsIguana™
 
-AI Research Portfolio. FakeNewsIguana™ was part of a mission to explore and understand AI-generated, human-controlled work of all kinds. Ultimately contributing to the promotion and advancement of AI safety.
+AI Safety Research Portfolio. Part of a mission to explore and understand AI-generated, human-controlled work of all kinds. Ultimately contributing to the promotion and advancement of AI safety. 
 
-by Josiah Rhys Jacobson
+By Josiah Rhys Jacobson.
 
 ![](Slides/01%20FNI%20AuraLock%20-%20Showreel.001.jpeg)
 
@@ -53,7 +53,6 @@ by Josiah Rhys Jacobson
 ![](Slides/01%20FNI%20AuraLock%20-%20Showreel.025.jpeg)
 
 ![](Slides/01%20FNI%20AuraLock%20-%20Showreel.026.jpeg)
-(Curation of frames from TRON:ARES trailer)
 
 ![](Slides/01%20FNI%20AuraLock%20-%20Showreel.027.jpeg)
 
@@ -63,7 +62,11 @@ by Josiah Rhys Jacobson
 
 ![](Slides/01%20FNI%20AuraLock%20-%20Showreel.030.jpeg)
 
-(Slides 31-33 removed by author due to graphic content)
+![](Slides/01%20FNI%20AuraLock%20-%20Showreel.031.jpeg)
+
+![](Slides/01%20FNI%20AuraLock%20-%20Showreel.032.jpeg)
+
+![](Slides/01%20FNI%20AuraLock%20-%20Showreel.033.jpeg)
 
 ![](Slides/01%20FNI%20AuraLock%20-%20Showreel.034.jpeg)
 
@@ -102,9 +105,14 @@ by Josiah Rhys Jacobson
 ![](Slides/01%20FNI%20AuraLock%20-%20Showreel.051.jpeg)
 
 ![](Slides/01%20FNI%20AuraLock%20-%20Showreel.052.jpeg)
+(Curation of frames from TRON:ARES trailer)
 
 ![](Slides/01%20FNI%20AuraLock%20-%20Showreel.053.jpeg)
 
 ![](Slides/01%20FNI%20AuraLock%20-%20Showreel.054.jpeg)
 
 ![](Slides/01%20FNI%20AuraLock%20-%20Showreel.055.jpeg)
+
+![](Slides/01%20FNI%20AuraLock%20-%20Showreel.056.jpeg)
+
+![](Slides/01%20FNI%20AuraLock%20-%20Showreel.057.jpeg)
