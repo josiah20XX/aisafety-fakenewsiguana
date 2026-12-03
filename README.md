@@ -107,9 +107,9 @@ By Josiah Rhys Jacobson.
 ![](Slides/01%20FNI%20AuraLock%20-%20Showreel.051.jpeg)
 
 ![](Slides/01%20FNI%20AuraLock%20-%20Showreel.052.jpeg)
-(Curation of frames from TRON:ARES trailer)
 
 ![](Slides/01%20FNI%20AuraLock%20-%20Showreel.053.jpeg)
+(Curation of frames from TRON:ARES trailer)
 
 ![](Slides/01%20FNI%20AuraLock%20-%20Showreel.054.jpeg)
 
@@ -118,3 +118,5 @@ By Josiah Rhys Jacobson.
 ![](Slides/01%20FNI%20AuraLock%20-%20Showreel.056.jpeg)
 
 ![](Slides/01%20FNI%20AuraLock%20-%20Showreel.057.jpeg)
+
+![](Slides/01%20FNI%20AuraLock%20-%20Showreel.058.jpeg)
